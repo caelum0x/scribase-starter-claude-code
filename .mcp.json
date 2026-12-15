@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "scribase": {
+      "type": "http",
+      "url": "https://api.scribase.com/mcp"
+    }
+  }
+}
